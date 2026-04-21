@@ -1,0 +1,2 @@
+# servidor
+pvp free
